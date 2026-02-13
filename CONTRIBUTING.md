@@ -70,6 +70,12 @@ git checkout -b my-new-branch
 pnpm install
 ```
 
+### Create a local env file
+
+```bash
+cp apps/v4/.env.example apps/v4/.env.local
+``` 
+
 ### Run a workspace
 
 You can use the `pnpm --filter=[WORKSPACE]` command to start the development process for a workspace.
